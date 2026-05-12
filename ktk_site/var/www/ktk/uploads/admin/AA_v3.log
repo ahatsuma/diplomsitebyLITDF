@@ -1,0 +1,9 @@
+20251008-14:23:56.418000 00001D18 - ERROR: ERROR: 2 RLEvent::TryToOpen(Global\AANS_FvwjZ_CHI)
+20251201-23:21:49.862000 00002740 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:23:50.423000 00002538 - ERROR: ERROR 10054 -1 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:25:09.068000 000026A8 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:30:13.628000 000016E0 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:32:59.811000 0000342C - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:39:51.932000 00001760 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:47:35.945000 000028E8 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
+20251201-23:50:55.675000 00002C90 - ERROR: ERROR 0 0 in TransportTCP2::ReadExact()#2 in Vr::run_un
